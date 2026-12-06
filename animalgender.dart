@@ -1,0 +1,1 @@
+enum animalGender { male, female }
